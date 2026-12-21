@@ -11,6 +11,7 @@
   <style>
     :root{--bg:#f6f7f2;--paper:#fff;--ink:#20352d;--muted:#728078;--line:#e7ece6;--green:#287a55;--green2:#e7f3eb;--lime:#d9edc9;--orange:#ad7135;--orange-bg:#fff4e7;--red:#a84e4e;--shadow:0 8px 28px rgba(30,60,43,.06);--radius:22px}
     *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer} .app{max-width:760px;margin:0 auto;padding:22px 18px 42px}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.brand{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:15px;background:var(--green);display:grid;place-items:center;color:white;font-size:23px}.brand h1{font-size:21px;margin:0;letter-spacing:-.5px}.brand p{font-size:12px;color:var(--muted);margin:1px 0 0}.icon-btn{border:1px solid var(--line);background:var(--paper);width:43px;height:43px;border-radius:14px;color:var(--ink);font-size:19px}.datebar{display:flex;align-items:center;justify-content:space-between;margin:4px 2px 13px}.datebar h2{font-size:19px;margin:0}.datebar input{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:white;color:var(--ink)}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:19px;box-shadow:var(--shadow);margin-bottom:15px}.summary{background:linear-gradient(130deg,#e9f3e8,#f6f8f0);border:0}.summary-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.eyebrow{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);font-weight:700}.goal{font-size:13px;color:var(--muted)}.kcal-line{display:flex;align-items:baseline;gap:6px;margin:9px 0 12px}.kcal-line strong{font-size:42px;letter-spacing:-2px;line-height:1.1}.kcal-line span{color:var(--muted);font-size:14px}.progress{height:10px;background:#d9e4d8;border-radius:20px;overflow:hidden}.progress>div{height:100%;width:0;background:var(--green);border-radius:20px;transition:width .25s}.remaining{font-size:12px;color:var(--muted);margin-top:8px}.macros{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:19px}.macro{background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.8);padding:10px 12px;border-radius:15px}.macro b{display:block;font-size:18px}.macro span{font-size:12px;color:var(--muted)}.section-head{display:flex;justify-content:space-between;align-items:center;margin:23px 2px 12px}.section-head h3{font-size:17px;margin:0}.small-link{color:var(--green);border:0;background:transparent;font-size:13px;font-weight:650;padding:4px}.add-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.add-tile{border:1px solid var(--line);border-radius:18px;padding:16px;background:#fff;text-align:left;color:var(--ink);display:flex;align-items:center;gap:12px;min-height:75px}.add-tile:active,.primary:active{transform:scale(.99)}.tile-icon{width:42px;height:42px;border-radius:14px;background:var(--green2);display:grid;place-items:center;font-size:21px;flex:none}.add-tile b{display:block;font-size:14px}.add-tile small{display:block;font-size:11px;color:var(--muted);margin-top:2px}.meal{padding:16px 17px}.meal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}.meal-head h4{margin:0;font-size:15px}.meal-total{font-weight:700;font-size:13px;color:var(--muted)}.empty{color:#96a199;font-size:13px;margin:0}.food-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.food-thumb{width:45px;height:45px;border-radius:12px;object-fit:cover;background:#f0f2ed;flex:none}.food-placeholder{width:45px;height:45px;border-radius:12px;background:#f0f2ed;display:grid;place-items:center;font-size:19px;flex:none}.food-info{min-width:0;flex:1}.food-info b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.food-info small{font-size:11px;color:var(--muted)}.food-kcal{font-size:13px;font-weight:700;white-space:nowrap}.delete{border:0;background:transparent;color:#9ba69e;font-size:18px;padding:4px 0 4px 5px}.advice{display:flex;gap:11px;align-items:flex-start;background:#f2f7ef;border-radius:16px;padding:14px}.advice-icon{font-size:21px}.advice b{font-size:13px;display:block;margin-bottom:2px}.advice p{font-size:12px;color:var(--muted);margin:0}.ai-status{font-size:12px;color:var(--muted);margin:8px 2px;min-height:18px}.ai-choices{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.ai-choice{border:1px solid #d8e8db;background:#f2f8f2;color:var(--ink);border-radius:13px;padding:9px 11px;font-size:12px;text-align:left}.ai-choice b{display:block;font-size:12px}.ai-choice small{color:var(--muted)}.ai-note{border-radius:13px;background:#f7f7f1;padding:11px 12px;color:var(--muted);font-size:11px;line-height:1.45;margin:10px 0}.muted-note{font-size:11px;color:var(--muted);margin:11px 2px 0}.overlay{position:fixed;inset:0;background:rgba(19,37,27,.38);display:none;align-items:flex-end;justify-content:center;padding:12px;z-index:5}.overlay.open{display:flex}.sheet{width:min(100%,560px);max-height:92dvh;overflow:auto;background:var(--paper);border-radius:25px;padding:21px;box-shadow:0 20px 70px rgba(0,0,0,.2)}.sheet-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.sheet h3{margin:0;font-size:19px}.close{border:0;background:#f2f4ef;border-radius:50%;width:35px;height:35px;font-size:19px}.field{margin:12px 0}.field label{display:block;font-size:12px;color:var(--muted);font-weight:650;margin-bottom:6px}.field input,.field select{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:#83b494;box-shadow:0 0 0 3px #e6f2e9}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.preview{display:none;width:100%;max-height:190px;object-fit:cover;border-radius:15px;margin-top:9px}.help{font-size:11px;color:var(--muted);margin:5px 0}.estimate{background:#f1f6ef;padding:13px;border-radius:14px;font-size:13px;margin:12px 0}.estimate strong{font-size:18px}.primary{width:100%;border:0;border-radius:14px;background:var(--green);color:white;padding:14px;font-weight:700;margin-top:9px}.secondary{width:100%;border:1px solid var(--line);background:white;color:var(--ink);padding:12px;border-radius:14px;font-weight:650;margin-top:9px}.settings-copy{font-size:12px;color:var(--muted);margin:8px 0}.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#20352d;color:white;padding:11px 16px;border-radius:99px;font-size:13px;opacity:0;transition:.2s;pointer-events:none;z-index:9;max-width:90vw;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.footer{text-align:center;color:#96a199;font-size:11px;margin:20px 10px 0}.hidden{display:none!important}.nutrition-hidden{display:none!important}
+    .track-card{background:linear-gradient(135deg,#edf6ee,#f8f8f1);border:1px solid #e2eee3}.track-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.track-head h3{margin:0;font-size:17px}.track-count{font-size:12px;color:var(--green);font-weight:700}.track-progress{height:9px;background:#dce8dc;border-radius:20px;overflow:hidden;margin:12px 0 8px}.track-progress>div{height:100%;width:0;background:var(--green);border-radius:20px;transition:width .2s}.track-copy{font-size:12px;color:var(--muted);margin:0 0 10px}.daily-summary{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.daily-pill{font-size:11px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 9px;color:var(--ink)}.fav-wrap{margin:12px 0}.fav-label{font-size:12px;color:var(--muted);font-weight:650;margin:0 0 7px}.fav-grid{display:flex;flex-wrap:wrap;gap:7px}.fav-btn{border:1px solid #dce9dd;background:#f4f8f2;color:var(--ink);border-radius:99px;padding:8px 10px;font-size:11px}.fav-btn:active{background:#e5f0e5}.subhead{font-size:13px;font-weight:700;margin:14px 0 5px;color:var(--ink)}.day-note{font-size:11px;color:var(--muted);margin:8px 2px}.daily-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.daily-grid .field{margin:8px 0}.daily-grid .field.full{grid-column:1/-1}.field textarea{width:100%;min-height:72px;padding:12px 13px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);font:inherit;resize:vertical}.track-tag{display:inline-block;border-radius:99px;background:#e4f1e6;color:#276c4e;font-size:10px;padding:4px 8px;font-weight:700}
     @media(min-width:620px){.app{padding-top:30px}.overlay{align-items:center}.sheet{border-radius:25px}.summary{padding:23px}.card{padding:21px}}
   </style>
 </head>
@@ -22,6 +23,13 @@
     </header>
 
     <div class="datebar"><h2 id="dateTitle">Сьогодні</h2><input type="date" id="dayPicker" aria-label="Обрати дату"></div>
+    <section class="card track-card" aria-label="14-денне спостереження">
+      <div class="track-head"><h3>🌿 Перші 14 днів — спостерігаємо</h3><span class="track-count" id="trackingCount">0 / 14 днів</span></div>
+      <div class="track-progress"><div id="trackingFill"></div></div>
+      <p class="track-copy" id="trackingText">Поки не потрібно спеціально урізати їжу. Записуйте звичні порції, напої, сон і самопочуття — так побачимо реальну картину.</p>
+      <div class="daily-summary" id="dailySummary"><span class="daily-pill">Ще немає запису про сон</span><span class="daily-pill">Воду можна додати нижче</span></div>
+      <button class="secondary" type="button" id="logDayBtn">Записати воду, сон, вагу та самопочуття</button>
+    </section>
 
     <section class="card summary">
       <div class="summary-head"><span class="eyebrow">З'їдено за день</span><span class="goal" id="goalLabel">Ціль: не задана</span></div>
@@ -46,7 +54,7 @@
 
     <div class="section-head"><h3>Підказка дня</h3></div>
     <section class="card" style="padding:13px"><div class="advice"><span class="advice-icon">🌿</span><div><b id="adviceTitle">Почнімо з простого</b><p id="adviceText">Додавайте їжу протягом дня. Тут з'являтимуться доброзичливі підказки щодо раціону.</p></div></div><p class="muted-note">Калорійність орієнтовна: реальні значення залежать від рецепта, кількості олії та розміру порції. Не потрібно прагнути ідеальних цифр щодня.</p></section>
-    <div class="footer">Орієнтовні харчові значення · Записи зберігаються на цьому пристрої · Версія 2.3</div>
+    <div class="footer">Орієнтовні харчові значення · Записи зберігаються на цьому пристрої · Версія 3.0 · 14-денне спостереження</div>
   </main>
 
   <div class="overlay" id="foodOverlay" role="dialog" aria-modal="true" aria-label="Додати їжу"><div class="sheet">
@@ -54,17 +62,37 @@
     <form id="foodForm">
       <div class="field"><label for="mealType">Прийом їжі</label><select id="mealType"><option>Сніданок</option><option>Обід</option><option>Вечеря</option><option>Перекус</option></select></div>
       <div class="field"><label for="foodName">Що було в тарілці?</label><input id="foodName" list="foodOptions" placeholder="Наприклад: борщ зі сметаною або гречка, котлета" required autocomplete="off"><datalist id="foodOptions"></datalist><p class="help" id="foodLookupHelp">Просто напишіть назву — калорії та БЖВ додаток підбере сам.</p></div>
+      <div class="fav-wrap"><p class="fav-label">Звичні продукти мами — натисніть, щоб додати</p><div class="fav-grid" id="favoriteFoods"></div><p class="help">Значення приблизні. Для печива, ковбаси, печінки тріски та хлібців краще звірити етикетку.</p></div>
       <div class="field"><label for="foodGrams">Приблизна порція, грамів</label><input id="foodGrams" type="number" min="1" max="3000" value="250" required><p class="help">Можна залишити 250 г або змінити. Фото не дає змоги точно визначити вагу.</p></div>
-      <div class="field"><label for="foodPhoto">Або сфотографуйте тарілку</label><input id="foodPhoto" type="file" accept="image/*" capture="environment"><img class="preview" id="photoPreview" alt="Попередній перегляд фото"><button class="secondary" type="button" id="analyzePhotoBtn" disabled>✨ Розпізнати страву на фото</button><div class="ai-status" id="aiStatus" aria-live="polite">Після фото додаток запропонує, що це може бути.</div><div class="ai-choices hidden" id="aiChoices" aria-label="Варіанти розпізнавання"></div><div class="ai-note">Фото аналізується на телефоні й не надсилається на сервер. Перший запуск завантажить модель приблизно 60–95 МБ. Вона розпізнає 101 поширену категорію, але може помилятися з домашніми українськими стравами. Калорії та БЖВ беруться з орієнтовного довідника; порцію перевірте самостійно.</div></div>
+      <div class="field"><label for="foodPhoto">Або сфотографуйте тарілку</label><input id="foodPhoto" type="file" accept="image/*" capture="environment"><img class="preview" id="photoPreview" alt="Попередній перегляд фото"><button class="secondary" type="button" id="analyzePhotoBtn" disabled>✨ Розпізнати страву на фото</button><div class="ai-status" id="aiStatus" aria-live="polite">Після фото додаток запропонує, що це може бути.</div><div class="ai-choices hidden" id="aiChoices" aria-label="Варіанти розпізнавання"></div><div class="ai-note">Фото аналізується на телефоні й не надсилається на сервер. Перший запуск завантажить модель приблизно 60–95 МБ. Модель дає лише приблизну підказку для одного зображення: вона не визначає точну вагу або всі складники змішаної тарілки. Для звичних продуктів краще користуватися персональним списком нижче; порцію потрібно перевірити самостійно.</div></div>
       <div class="estimate" id="estimateBox">Напишіть страву або додайте фото — додаток сам оцінить калорії та БЖВ.</div>
       <div class="nutrition-hidden" aria-hidden="true"><input id="foodKcal100" type="number"><input id="foodProtein" type="number"><input id="foodFat" type="number"><input id="foodCarbs" type="number"></div>
       <button class="primary" type="submit">Додати до щоденника</button>
     </form>
   </div></div>
 
+  <div class="overlay" id="dailyOverlay" role="dialog" aria-modal="true" aria-label="Щоденний запис">
+    <div class="sheet">
+      <div class="sheet-top"><h3>Мій день — необов'язкові записи</h3><button class="close" data-close="dailyOverlay" aria-label="Закрити">×</button></div>
+      <p class="settings-copy">Заповнюйте лише те, що зручно. Тут немає оцінок чи штрафів за пропуски.</p>
+      <form id="dailyForm">
+        <div class="daily-grid">
+          <div class="field"><label for="dayWater">Вода та інші напої, л</label><input id="dayWater" type="number" min="0" max="8" step="0.1" placeholder="Наприклад, 1.7"></div>
+          <div class="field"><label for="daySleep">Сон минулої ночі, год</label><input id="daySleep" type="number" min="0" max="24" step="0.5" placeholder="Наприклад, 7.5"></div>
+          <div class="field"><label for="dayWeight">Вага, кг (не щодня)</label><input id="dayWeight" type="number" min="35" max="250" step="0.1" placeholder="За бажанням"></div>
+          <div class="field"><label for="dayActivity">Активність</label><select id="dayActivity"><option value="">Не записувати</option><option>Звичайний день</option><option>Прогулянка</option><option>Тренування в залі</option><option>Домашня активність</option><option>Відпочинок</option></select></div>
+          <div class="field"><label for="dayActivityMinutes">Активність, хв (необов'язково)</label><input id="dayActivityMinutes" type="number" min="0" max="600" step="5" placeholder="Наприклад, 30"></div>
+          <div class="field"><label for="dayBowel">Кишечник (за бажанням)</label><select id="dayBowel"><option value="">Не записувати</option><option>Було, без труднощів</option><option>Було важко / твердий стілець</option><option>Не було</option><option>Рідкий стілець</option></select></div>
+          <div class="field full"><label for="dayDrinks">Які напої були протягом дня?</label><textarea id="dayDrinks" placeholder="Наприклад: 2 кави, одна з 30 г молока; чай..."></textarea></div>
+          <div class="field full"><label for="dayNotes">Самопочуття, голод, живіт або інші нотатки</label><textarea id="dayNotes" placeholder="За бажанням, кілька слів про день..."></textarea></div>
+        </div>
+        <button class="primary" type="submit">Зберегти запис дня</button>
+      </form>
+    </div>
+  </div>
   <div class="overlay" id="settingsOverlay" role="dialog" aria-modal="true" aria-label="Профіль та налаштування"><div class="sheet">
     <div class="sheet-top"><h3>Профіль і ціль</h3><button class="close" data-close="settingsOverlay" aria-label="Закрити">×</button></div>
-    <p class="settings-copy">Заповніть дані, щоб отримати приблизний орієнтир калорій. Розрахунок не є медичною рекомендацією.</p>
+    <p class="settings-copy">Профіль допомагає оцінити загальний контекст. Перші 14 днів додаток не встановлює жорсткої калорійної цілі — спершу збираємо звичний раціон.</p>
     <form id="profileForm">
       <div class="two"><div class="field"><label for="age">Вік, років</label><input id="age" type="number" min="18" max="100" placeholder="Наприклад, 48"></div><div class="field"><label for="height">Зріст, см</label><input id="height" type="number" min="130" max="220" placeholder="Наприклад, 165"></div></div>
       <div class="two"><div class="field"><label for="weight">Поточна вага, кг</label><input id="weight" type="number" min="35" max="250" step="0.1" placeholder="Наприклад, 78"></div><div class="field"><label for="goalWeight">Бажана вага, кг</label><input id="goalWeight" type="number" min="35" max="250" step="0.1" placeholder="Необов'язково"></div></div>
@@ -154,7 +182,18 @@
     {n:'Апельсин',k:47,p:.9,f:.1,c:12,keys:['апельсин','апельсини']},
     {n:'Груша',k:57,p:.4,f:.1,c:15,keys:['груша','груші']},
     {n:'Виноград',k:69,p:.7,f:.2,c:18,keys:['виноград']},
-    {n:'Мандарин',k:53,p:.8,f:.3,c:13,keys:['мандарин','мандарини']}
+    {n:'Мандарин',k:53,p:.8,f:.3,c:13,keys:['мандарин','мандарини']},
+    {n:'Гречка суха',k:343,p:13.3,f:3.4,c:71.5,keys:['гречка суха','суха гречка','гречаної крупи сухої']},
+    {n:'Ковбаса куряча варена',k:220,p:14,f:17,c:3,keys:['куряча варена ковбаса','варена куряча ковбаса','куряча ковбаса']},
+    {n:'Печиво брауні',k:430,p:5,f:21,c:56,keys:['печиво брауні','брауні','brownie']},
+    {n:'Хлібець',k:350,p:10,f:3,c:68,keys:['хлібець','хлібці']},
+    {n:'Оливкова олія',k:884,p:0,f:100,c:0,keys:['оливкова олія','оливкової олії']},
+    {n:'Печінка тріски консервована',k:615,p:4.2,f:65,c:1,keys:['печінка тріски','печінки тріски']},
+    {n:'Гомілка куряча варена без шкіри',k:170,p:28,f:6,c:0,keys:['гомілка варена без шкіри','куряча гомілка варена']},
+    {n:'Помідори чері',k:18,p:.9,f:.2,c:3.9,keys:['помідори чері','черрі','чері']},
+    {n:'Ківі',k:61,p:1.1,f:.5,c:15,keys:['ківі']},
+    {n:'Молоко безлактозне',k:48,p:3.2,f:2.5,c:4.7,keys:['безлактозне молоко','молоко без лактози']},
+    {n:'Кава чорна без цукру',k:2,p:.1,f:0,c:0,keys:['кава чорна','кава з цукрозамінником','кава без цукру']}
   ];
   const AI_FOOD = {
     apple_pie: {n:'Яблучний пиріг',k:265,p:2.4,f:12,c:35},
@@ -262,30 +301,64 @@
   const $ = id => document.getElementById(id);
   const today = () => {const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
   let state = load(); let selectedPhoto = ''; let foodClassifier = null; let foodClassifierPromise = null; let aiPredictions = [];
-  function load(){try{return JSON.parse(localStorage.getItem('miyRatsion_v1'))||{entries:[],profile:{}}}catch(e){return {entries:[],profile:{}}}}
+  function load(){
+    const defaults={entries:[],profile:{age:'',height:'',weight:'',goalWeight:'',activity:1.375,medical:false},daily:{},trackingStart:today()};
+    try{const saved=JSON.parse(localStorage.getItem('miyRatsion_v1'))||{};return {...defaults,...saved,entries:Array.isArray(saved.entries)?saved.entries:[],profile:{...defaults.profile,...(saved.profile||{})},daily:saved.daily||{},trackingStart:saved.trackingStart||today()}}
+    catch(e){return defaults}
+  }
   function save(){try{localStorage.setItem('miyRatsion_v1',JSON.stringify(state))}catch(e){toast('Недостатньо місця для збереження. Видаліть старі фото або зробіть копію.')}}
   function dateLabel(iso){if(iso===today())return 'Сьогодні';const d=new Date(iso+'T12:00:00');return d.toLocaleDateString('uk-UA',{weekday:'long',day:'numeric',month:'long'})}
   function num(v){const n=Number(v);return Number.isFinite(n)?n:0}
   function round(v){return Math.round(v*10)/10}
   function normal(s){return String(s||'').toLocaleLowerCase('uk').trim().replace(/[’']/g,'')}
   function matchFood(s){const q=normal(s);if(!q)return null;return DB.find(x=>normal(x.n)===q)||DB.find(x=>x.keys.some(k=>normal(k)===q))||DB.find(x=>x.keys.some(k=>q.includes(normal(k))||normal(k).includes(q)&&q.length>3))||null}
-  function populateOptions(){ $('foodOptions').innerHTML=DB.map(x=>`<option value="${esc(x.n)}"></option>`).join('') }
+  function populateOptions(){ $('foodOptions').innerHTML=MOM_FAVOURITES.map(x=>`<option value="${esc(x.name)}"></option>`).join('') }
   function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
   function currentDay(){return $('dayPicker').value||today()}
   function dayEntries(){return state.entries.filter(x=>x.date===currentDay())}
   function totals(items){return items.reduce((a,x)=>({k:a.k+x.kcal,p:a.p+x.p,f:a.f+x.f,c:a.c+x.c}),{k:0,p:0,f:0,c:0})}
-  function profileTarget(){const p=state.profile||{};if(!p.age||!p.height||!p.weight||p.medical)return null;const bmr=10*p.weight+6.25*p.height-5*p.age-161;const tdee=bmr*(Number(p.activity)||1.2);const bmi=p.weight/((p.height/100)**2);const maintenance=bmi<18.5||(p.goalWeight&&p.goalWeight>=p.weight);return {bmr,tdee,target:Math.round((maintenance?tdee:tdee-300)/50)*50,maintenance,bmi}}
+  function profileTarget(){return null /* first 14 days are for observation, not calorie restriction */}
   function render(){
     const items=dayEntries(),t=totals(items),target=profileTarget();
     $('dateTitle').textContent=dateLabel(currentDay());$('totalKcal').textContent=Math.round(t.k).toLocaleString('uk-UA');
     $('totalProtein').textContent=Math.round(t.p)+' г';$('totalFat').textContent=Math.round(t.f)+' г';$('totalCarbs').textContent=Math.round(t.c)+' г';
     if(target){$('goalLabel').textContent=(target.maintenance?'Підтримка: ':'Орієнтир: ')+target.target.toLocaleString('uk-UA')+' ккал';const pct=Math.min(100,t.k/target.target*100);$('progressFill').style.width=pct+'%';$('remainingText').textContent=t.k<=target.target?`Залишок до орієнтира: ${Math.round(target.target-t.k).toLocaleString('uk-UA')} ккал.`:`Орієнтир перевищено на ${Math.round(t.k-target.target).toLocaleString('uk-UA')} ккал. Це не привід пропускати наступний прийом їжі.`}
-    else{$('goalLabel').textContent='Ціль: не задана';$('progressFill').style.width='0%';$('remainingText').textContent='Заповніть профіль у налаштуваннях, щоб отримати орієнтир.'}
+    else{$('goalLabel').textContent='14 днів спостереження';$('progressFill').style.width='0%';$('remainingText').textContent='Поки не рахуємо ліміт: спершу фіксуємо звичний раціон і самопочуття.'}
     const meals=['Сніданок','Обід','Вечеря','Перекус'];
     $('mealsContainer').innerHTML=meals.map(meal=>{const arr=items.filter(x=>x.meal===meal);const sum=totals(arr).k;return `<section class="card meal"><div class="meal-head"><h4>${mealIcon(meal)} ${meal}</h4><span class="meal-total">${Math.round(sum)} ккал</span></div>${arr.length?arr.map(x=>`<div class="food-row">${x.photo?`<img class="food-thumb" src="${x.photo}" alt="Фото їжі">`:`<div class="food-placeholder">🍽️</div>`}<div class="food-info"><b>${esc(x.name)}</b><small>${x.grams} г · Б ${round(x.p)} г · Ж ${round(x.f)} г · В ${round(x.c)} г</small></div><span class="food-kcal">${Math.round(x.kcal)} ккал</span><button class="delete" data-delete="${x.id}" aria-label="Видалити запис">×</button></div>`).join(''):`<p class="empty">Поки немає записів</p>`}</section>`}).join('');
     document.querySelectorAll('[data-delete]').forEach(b=>b.addEventListener('click',()=>{if(confirm('Видалити цей запис?')){state.entries=state.entries.filter(x=>x.id!==b.dataset.delete);save();render();toast('Запис видалено')}}));
-    updateAdvice(items,t,target);
+    updateAdvice(items,t,target);renderDailySummary();renderTrackingProgress();
   }
+  function addDaysISO(iso,days){const d=new Date(iso+'T12:00:00');d.setDate(d.getDate()+days);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
+  function dayLog(date=currentDay()){return state.daily?.[date]||{}}
+  function renderDailySummary(){
+    const d=dayLog();const pills=[];
+    if(d.water)pills.push(`💧 Вода/напої: ${d.water} л`);
+    if(d.sleep)pills.push(`🌙 Сон: ${d.sleep} год`);
+    if(d.weight)pills.push(`⚖️ Вага: ${d.weight} кг`);
+    if(d.bowel)pills.push(`🌿 Кишечник: ${d.bowel}`);
+    if(d.activity)pills.push(`🚶 ${d.activity}${d.activityMinutes?' · '+d.activityMinutes+' хв':''}`);
+    if(d.drinks)pills.push('☕ Напої записані');
+    if(d.notes)pills.push('📝 Є нотатка');
+    $('dailySummary').innerHTML=pills.length?pills.map(x=>`<span class="daily-pill">${esc(x)}</span>`).join(''):'<span class="daily-pill">Сон, вода й самопочуття ще не записані — це необов’язково</span>';
+    $('logDayBtn').textContent=Object.keys(d).some(k=>String(d[k]||'').trim())?'Оновити запис дня':'Записати воду, сон, вагу та самопочуття';
+  }
+  function renderTrackingProgress(){
+    const start=state.trackingStart||today(),end=addDaysISO(start,13),now=currentDay();
+    let days=0;for(let i=0;i<14;i++){const date=addDaysISO(start,i);const hasFood=state.entries.some(x=>x.date===date);const d=state.daily?.[date]||{};const hasLog=Object.values(d).some(v=>String(v??'').trim()!=='');if(hasFood||hasLog)days++}
+    const elapsed=Math.max(0,Math.min(14,Math.floor((new Date(now+'T12:00:00')-new Date(start+'T12:00:00'))/86400000)+1));
+    $('trackingCount').textContent=`${days} / 14 днів`;$('trackingFill').style.width=(days/14*100)+'%';
+    $('trackingText').textContent=days>=14?'Є записи за всі 14 днів. Після завершення можна буде подивитися тенденції ваги, раціону, сну та роботи кишечника.':`Період: ${new Date(start+'T12:00:00').toLocaleDateString('uk-UA')} – ${new Date(end+'T12:00:00').toLocaleDateString('uk-UA')}. Заповнено ${days} дн. з 14. День ${elapsed||1} із 14 за календарем. Пропуски — це нормально.`;
+  }
+  function fillDailyForm(){const d=dayLog();$('dayWater').value=d.water??'';$('daySleep').value=d.sleep??'';$('dayWeight').value=d.weight??'';$('dayActivity').value=d.activity??'';$('dayActivityMinutes').value=d.activityMinutes??'';$('dayBowel').value=d.bowel??'';$('dayDrinks').value=d.drinks??'';$('dayNotes').value=d.notes??''}
+  function saveDailyForm(e){e.preventDefault();const d={water:$('dayWater').value?num($('dayWater').value):'',sleep:$('daySleep').value?num($('daySleep').value):'',weight:$('dayWeight').value?num($('dayWeight').value):'',activity:$('dayActivity').value,activityMinutes:$('dayActivityMinutes').value?num($('dayActivityMinutes').value):'',bowel:$('dayBowel').value,drinks:$('dayDrinks').value.trim(),notes:$('dayNotes').value.trim()};const has=Object.values(d).some(v=>String(v??'').trim()!=='');if(has){state.daily=state.daily||{};state.daily[currentDay()]=d}else if(state.daily)delete state.daily[currentDay()];save();close('dailyOverlay');render();toast('Запис дня збережено')}
+  const MOM_FAVOURITES=[
+    {name:'Яйце варене',grams:50},{name:'Печиво брауні',grams:30},{name:'Хлібець',grams:10},{name:'Масло вершкове',grams:3},
+    {name:'Ковбаса куряча варена',grams:30},{name:'Куряче філе запечене',grams:150},{name:'Гречка суха',grams:50},{name:'Квашена капуста',grams:100},
+    {name:'Оливкова олія',grams:14},{name:'Печінка тріски консервована',grams:30},{name:'Гомілка куряча варена без шкіри',grams:90},{name:'Помідори чері',grams:120},
+    {name:'Ківі',grams:75},{name:'Молоко безлактозне',grams:30},{name:'Сир кисломолочний 5%',grams:100},{name:'Кава чорна без цукру',grams:200}
+  ];
+  function renderFavouriteFoods(){const box=$('favoriteFoods');if(!box)return;box.innerHTML='';MOM_FAVOURITES.forEach(item=>{const b=document.createElement('button');b.type='button';b.className='fav-btn';b.textContent=item.name;b.addEventListener('click',()=>{const food=DB.find(x=>x.n===item.name)||matchFood(item.name);if(!food){toast('Цей продукт ще не доданий до довідника');return}$('foodName').value=food.n;$('foodGrams').value=item.grams;setFoodData(food);$('foodLookupHelp').textContent=`Обрано ${food.n}; початкова порція ${item.grams} г. За потреби змініть її.`;$('aiChoices').classList.add('hidden')});box.appendChild(b)})}
   function mealIcon(m){return {'Сніданок':'🌤️','Обід':'🥗','Вечеря':'🌙','Перекус':'🍎'}[m]||'🍽️'}
   function updateAdvice(items,t,target){let title='Кожен запис допомагає побачити картину';let msg='Додавайте їжу протягом дня. Не потрібно голодувати або компенсувати їжу пропуском наступного прийому.';
     if(items.length){const hasProtein=t.p>=45;const hasVeg=items.some(x=>/огір|помід|салат|капуст|морк|овоч|борщ/i.test(x.name));if(!hasProtein){title='Згадайте про білок';msg='Спробуйте додати до одного з прийомів яйця, рибу, курку, бобові або кисломолочний сир.'}else if(!hasVeg){title='Додайте овочі або фрукти';msg='Овочі та фрукти додають клітковину. Наприклад, огірок, помідор, яблуко або зелень.'}else{title='Гарний крок!';msg='У записах уже є білкові продукти та овочі/фрукти. Продовжуйте їсти регулярно й орієнтуйтеся на самопочуття.'}}
@@ -399,7 +472,7 @@
     const btn=$('analyzePhotoBtn');btn.disabled=true;btn.textContent='Розпізнаємо…';$('aiStatus').textContent='Підготовка моделі. Перший запуск може завантажувати близько 60–95 МБ…';$('aiChoices').classList.add('hidden');
     try{
       const classifier=await getFoodClassifier();$('aiStatus').textContent='Аналізуємо фото на цьому пристрої…';
-      const result=await classifier($('photoPreview'));
+      const result=await classifier(selectedPhoto,{top_k:5});
       aiPredictions=(Array.isArray(result)?result:[]).slice(0,5);
       if(!aiPredictions.length)throw new Error('No predictions');
       renderAiChoices(aiPredictions);applyAiChoice(0);
@@ -409,6 +482,7 @@
   }
   function updateEstimate(){const g=num($('foodGrams').value),k=num($('foodKcal100').value);if(k>0&&g>0){$('estimateBox').innerHTML=`<b>Орієнтовно за цю порцію: <strong>${Math.round(k*g/100)} ккал</strong></b><br><span style="color:#728078">Б ${round(num($('foodProtein').value)*g/100)} г · Ж ${round(num($('foodFat').value)*g/100)} г · В ${round(num($('foodCarbs').value)*g/100)} г</span><br><span style="color:#728078;font-size:11px">Розрахунок автоматичний; точність залежить від рецепта й порції.</span>`}else{$('estimateBox').textContent='Напишіть відому назву страви або скористайтеся фото — калорії та БЖВ підберуться автоматично.'}}
   function evaluateMeal(x){if(x.p<8&&x.kcal>250)return 'У цій страві небагато білка. Протягом дня можна додати яйця, рибу, курку, бобові або сир.';if(x.kcal>650)return 'Порція досить калорійна. Це не погано саме по собі — просто врахуйте її в загальному раціоні.';if(x.p>=20)return 'У страві є білок. Додавайте овочі або фрукти протягом дня.';return 'Це може бути частиною нормального раціону. Важливий баланс упродовж усього дня.'}
+  $('logDayBtn').addEventListener('click',()=>{fillDailyForm();open('dailyOverlay')});$('dailyForm').addEventListener('submit',saveDailyForm);
   $('foodName').addEventListener('input',applyTextEstimate);
   $('foodName').addEventListener('change',applyTextEstimate);
   $('foodGrams').addEventListener('input',updateEstimate);
@@ -418,14 +492,14 @@
   $('foodForm').addEventListener('submit',e=>{e.preventDefault();const name=$('foodName').value.trim(),grams=num($('foodGrams').value),k100=num($('foodKcal100').value);if(!name||grams<=0||k100<=0){toast('Спочатку введіть відому назву або розпізнайте фото');return}if(grams>3000||k100>1000){toast('Перевірте порцію');return}const factor=grams/100;const item={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),date:currentDay(),meal:$('mealType').value,name,grams,kcal:k100*factor,p:num($('foodProtein').value)*factor,f:num($('foodFat').value)*factor,c:num($('foodCarbs').value)*factor,photo:selectedPhoto};state.entries.push(item);save();close('foodOverlay');render();toast(evaluateMeal(item))});
   $('photoBtn').addEventListener('click',showFood);$('textBtn').addEventListener('click',showFood);$('settingsBtn').addEventListener('click',()=>{fillProfile();open('settingsOverlay')});document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>close(b.dataset.close)));document.querySelectorAll('.overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)close(o.id)}));
   $('dayPicker').value=today();$('dayPicker').addEventListener('change',render);$('todayBtn').addEventListener('click',()=>{$('dayPicker').value=today();render()});
-  function fillProfile(){const p=state.profile||{};['age','height','weight','goalWeight','activity'].forEach(id=>$(id).value=p[id]??(id==='activity'?'1.2':''));$('medicalFlag').checked=!!p.medical;updateProfileEstimate()}
-  function updateProfileEstimate(){const age=num($('age').value),h=num($('height').value),w=num($('weight').value),activity=num($('activity').value),medical=$('medicalFlag').checked;if(medical){$('profileEstimate').textContent='Через зазначений стан не розраховуємо дефіцит автоматично. Обговоріть безпечну ціль з лікарем або дієтологом.';return}if(age>=18&&h>=130&&w>=35){const bmr=10*w+6.25*h-5*age-161,tdee=bmr*activity,bmi=w/((h/100)**2),goal=num($('goalWeight').value),maintenance=bmi<18.5||(goal>0&&goal>=w),target=Math.round((maintenance?tdee:tdee-300)/50)*50;$('profileEstimate').innerHTML=`Приблизний основний обмін: <b>${Math.round(bmr)} ккал</b><br>Орієнтовна підтримка ваги: <b>${Math.round(tdee)} ккал/день</b><br>${maintenance?'Орієнтир для підтримки ваги':'М’який початковий орієнтир'}: <b>${target} ккал/день</b><p class="help">Це математична оцінка, а не призначення. Якщо ціль викликає слабкість, сильний голод або погіршення самопочуття — не дотримуйтеся її без консультації фахівця.</p>`}else{$('profileEstimate').textContent='Вкажіть вік, зріст і вагу — покажемо приблизний розрахунок.'}}
+  function fillProfile(){const p=state.profile||{};const defaults={age:'',height:'',weight:'',goalWeight:'',activity:1.375};Object.keys(defaults).forEach(id=>$(id).value=p[id]??defaults[id]);$('medicalFlag').checked=!!p.medical;updateProfileEstimate()}
+  function updateProfileEstimate(){const age=num($('age').value),h=num($('height').value),w=num($('weight').value),activity=num($('activity').value),medical=$('medicalFlag').checked;if(medical){$('profileEstimate').textContent='За наявності хронічного стану або ліків, що впливають на вагу чи апетит, калорійну ціль краще узгодити з лікарем.';return}if(age>=18&&h>=130&&w>=35){const bmr=10*w+6.25*h-5*age-161,tdee=bmr*activity,bmi=w/((h/100)**2),goal=num($('goalWeight').value);$('profileEstimate').innerHTML=`Орієнтовний основний обмін: <b>${Math.round(bmr)} ккал/день</b><br>Приблизна підтримка за обраної активності: <b>${Math.round(tdee)} ккал/день</b><br>ІМТ для довідки: <b>${round(bmi)}</b> · бажана перша ціль: <b>${goal||75} кг</b><p class="help">Це груба математична оцінка, а не призначення. Перші 14 днів не встановлюємо жорсткий ліміт і не зменшуємо порції спеціально — спершу подивимося на реальний раціон, активність, сон і самопочуття.</p>`}else{$('profileEstimate').textContent='Вкажіть вік, зріст і вагу — покажемо приблизний розрахунок.'}}
   ['age','height','weight','goalWeight','activity','medicalFlag'].forEach(id=>$(id).addEventListener('input',updateProfileEstimate));
   $('profileForm').addEventListener('submit',e=>{e.preventDefault();const p={age:num($('age').value),height:num($('height').value),weight:num($('weight').value),goalWeight:num($('goalWeight').value)||null,activity:num($('activity').value),medical:$('medicalFlag').checked};if(!p.age||!p.height||!p.weight){toast('Заповніть вік, зріст і вагу');return}if(p.age<18||p.age>100||p.height<130||p.height>220||p.weight<35||p.weight>250){toast('Перевірте вік, зріст і вагу');return}state.profile=p;save();close('settingsOverlay');render();toast('Профіль збережено')});
   $('exportBtn').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='miy-ratsion-backup-'+today()+'.json';a.click();URL.revokeObjectURL(url);toast('Резервну копію підготовлено')});
-  $('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!Array.isArray(data.entries)||typeof data.profile!=='object')throw new Error('bad');if(confirm('Замінити поточні записи даними з копії?')){state={entries:data.entries,profile:data.profile||{}};save();render();fillProfile();toast('Копію відновлено')}}catch(err){toast('Цей файл не схожий на резервну копію')}e.target.value=''});
+  $('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!Array.isArray(data.entries)||typeof data.profile!=='object')throw new Error('bad');if(confirm('Замінити поточні записи даними з копії?')){state={...state,...data,entries:data.entries,profile:data.profile||{},daily:data.daily||{},trackingStart:data.trackingStart||state.trackingStart||today()};save();render();fillProfile();toast('Копію відновлено')}}catch(err){toast('Цей файл не схожий на резервну копію')}e.target.value=''});
   $('clearBtn').addEventListener('click',()=>{if(confirm('Точно видалити всі записи та профіль із цього пристрою? Це неможливо скасувати.')){state={entries:[],profile:{}};save();render();fillProfile();toast('Дані видалено')}});
-  populateOptions();render();if('serviceWorker'in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+  populateOptions();renderFavouriteFoods();render();if('serviceWorker'in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
 })();
 </script>
 </body>

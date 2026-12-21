@@ -1,4 +1,4 @@
-const CACHE = 'miy-ratsion-v6-ai-retry';
+const CACHE = 'miy-ratsion-v7-14day-diary';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
